@@ -1,0 +1,18 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Réglages de l'éditeur
+.vscode/
+.idea/
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+
+# Dépendances installées avec Composer (si vous en utilisez)
+/vendor/
+
+# Fichiers de configuration contenant de VRAIS mots de passe (voir remarque)
+includes/config.local.php
